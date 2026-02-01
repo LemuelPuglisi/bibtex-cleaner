@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bibtex-cleaner/static/css/main.e6c13ad2.css",
+    "main.js": "/bibtex-cleaner/static/js/main.4980fa3c.js",
+    "static/js/453.3ab2ea31.chunk.js": "/bibtex-cleaner/static/js/453.3ab2ea31.chunk.js",
+    "index.html": "/bibtex-cleaner/index.html",
+    "main.e6c13ad2.css.map": "/bibtex-cleaner/static/css/main.e6c13ad2.css.map",
+    "main.4980fa3c.js.map": "/bibtex-cleaner/static/js/main.4980fa3c.js.map",
+    "453.3ab2ea31.chunk.js.map": "/bibtex-cleaner/static/js/453.3ab2ea31.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4980fa3c.js"
+  ]
+}
